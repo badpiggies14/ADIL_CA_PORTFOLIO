@@ -1,0 +1,221 @@
+.blob {
+  pointer-events: none;
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(8px);
+}
+
+.blobPrimary {
+  right: -60px;
+  top: -80px;
+  height: 280px;
+  width: 280px;
+  background: radial-gradient(circle, rgba(200, 240, 77, 0.08) 0%, transparent 70%);
+}
+
+.blobSecondary {
+  bottom: 100px;
+  left: -40px;
+  height: 200px;
+  width: 200px;
+  background: radial-gradient(circle, rgba(77, 184, 240, 0.06) 0%, transparent 70%);
+}
+
+.pulseFast {
+  animation: pulse 4s ease-in-out infinite;
+}
+
+.pulseSlow {
+  animation: pulse 6s ease-in-out 2s infinite;
+}
+
+.scanLine {
+  pointer-events: none;
+  position: absolute;
+  left: 0;
+  top: 15%;
+  height: 1px;
+  width: 100%;
+  background: linear-gradient(to right, transparent, rgba(200, 240, 77, 0.3), transparent);
+}
+
+.scanMotion {
+  animation: scanline 3s ease-in-out infinite;
+}
+
+.particle {
+  pointer-events: none;
+  position: absolute;
+  height: 3px;
+  width: 3px;
+  border-radius: 9999px;
+  background: #C8F04D;
+  box-shadow: 0 0 10px rgba(200, 240, 77, 0.65);
+  opacity: 0.25;
+}
+
+.particleMotion {
+  animation-name: particleDrift;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+.statusDot {
+  display: inline-block;
+  height: 6px;
+  width: 6px;
+  border-radius: 9999px;
+  background: #4ADDA8;
+  box-shadow: 0 0 14px rgba(74, 221, 168, 0.55);
+}
+
+.statusPulse {
+  animation: dotPulse 1.5s ease-in-out infinite;
+}
+
+.cursor {
+  color: #C8F04D;
+}
+
+.blink {
+  animation: blink 0.5s step-end infinite;
+}
+
+.statCard {
+  position: absolute;
+  z-index: 5;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.04);
+  padding: 8px 16px;
+  font-family: var(--font-jetbrains), monospace;
+  font-size: 11px;
+  line-height: 1.4;
+  white-space: nowrap;
+  backdrop-filter: blur(8px);
+  pointer-events: none;
+}
+
+.floatMotion {
+  animation-name: float;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+.scrollLine {
+  height: 24px;
+  width: 1px;
+  background: #C8F04D;
+  transform-origin: top;
+}
+
+.drawLine {
+  animation: drawLine 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 0.85;
+  }
+}
+
+@keyframes scanline {
+  0% {
+    top: 15%;
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  80% {
+    opacity: 1;
+  }
+  100% {
+    top: 85%;
+    opacity: 0;
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+@keyframes blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
+
+@keyframes drawLine {
+  0% {
+    opacity: 1;
+    transform: scaleY(0);
+  }
+  70% {
+    opacity: 1;
+    transform: scaleY(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scaleY(1);
+  }
+}
+
+@keyframes particleDrift {
+  0%,
+  100% {
+    opacity: 0.15;
+    transform: translateY(0);
+  }
+  50% {
+    opacity: 0.55;
+    transform: translateY(-28px);
+  }
+}
+
+@keyframes dotPulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.6;
+    transform: scale(1.5);
+  }
+}
+
+@media (min-width: 768px) {
+  .blobPrimary {
+    height: 380px;
+    width: 380px;
+  }
+
+  .blobSecondary {
+    height: 300px;
+    width: 300px;
+  }
+}
+
+@media (max-width: 359px) {
+  .hideTiny {
+    display: none;
+  }
+}

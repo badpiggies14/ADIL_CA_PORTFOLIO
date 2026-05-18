@@ -1,0 +1,11 @@
+<svg width="1200" height="750" viewBox="0 0 1200 750" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="750" fill="#111113"/>
+  <rect x="80" y="80" width="1040" height="590" rx="24" fill="#0A0A0B" stroke="rgba(255,255,255,.09)"/>
+  <rect x="120" y="125" width="250" height="500" rx="12" fill="#1A1A1E"/>
+  <rect x="405" y="125" width="655" height="110" rx="12" fill="#1A1A1E"/>
+  <rect x="405" y="265" width="300" height="360" rx="12" fill="#1A1A1E"/>
+  <rect x="735" y="265" width="325" height="360" rx="12" fill="#1A1A1E"/>
+  <path d="M445 545C520 438 570 510 640 395" stroke="#C8F04D" stroke-width="5"/>
+  <circle cx="910" cy="445" r="92" stroke="#C8F04D" stroke-width="28" stroke-opacity=".7"/>
+  <text x="140" y="170" fill="#C8F04D" font-family="monospace" font-size="24">AiPOD</text>
+</svg>

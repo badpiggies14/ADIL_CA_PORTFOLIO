@@ -1,0 +1,8 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#0A0A0B"/>
+  <path d="M0 420C180 330 280 520 458 420C636 320 720 120 1200 210V630H0V420Z" fill="#C8F04D" fill-opacity="0.08"/>
+  <circle cx="930" cy="258" r="150" stroke="#C8F04D" stroke-opacity="0.22"/>
+  <text x="90" y="230" fill="#C8F04D" font-family="Arial, sans-serif" font-size="24" letter-spacing="8">ADIL CA</text>
+  <text x="90" y="330" fill="#F0EEE8" font-family="Arial, sans-serif" font-size="68" font-weight="700">Designer x Developer</text>
+  <text x="90" y="395" fill="#9B9890" font-family="Arial, sans-serif" font-size="30">Building products for biotech, AI &amp; digital health.</text>
+</svg>

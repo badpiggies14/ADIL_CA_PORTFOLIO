@@ -1,0 +1,10 @@
+<svg width="1200" height="750" viewBox="0 0 1200 750" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="750" fill="#0B1014"/>
+  <rect x="100" y="100" width="1000" height="550" rx="22" fill="#111113" stroke="rgba(255,255,255,.08)"/>
+  <path d="M300 180C620 260 430 510 770 575" stroke="#4DB8F0" stroke-width="6"/>
+  <path d="M770 180C430 245 620 500 300 575" stroke="#4DB8F0" stroke-width="6" stroke-opacity=".45"/>
+  <g fill="#C8F04D">
+    <circle cx="410" cy="238" r="10"/><circle cx="662" cy="316" r="10"/><circle cx="525" cy="440" r="10"/><circle cx="745" cy="536" r="10"/>
+  </g>
+  <text x="150" y="180" fill="#F0EEE8" font-family="Arial" font-size="44" font-weight="700">GenetiQ</text>
+</svg>

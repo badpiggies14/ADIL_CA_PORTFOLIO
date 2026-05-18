@@ -1,0 +1,10 @@
+<svg width="1200" height="750" viewBox="0 0 1200 750" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="750" fill="#0A0A0B"/>
+  <path d="M100 540C290 220 505 640 700 300C835 66 990 142 1130 230" stroke="#F04DB8" stroke-width="14"/>
+  <path d="M80 190H1120" stroke="white" stroke-opacity=".08"/>
+  <path d="M80 375H1120" stroke="white" stroke-opacity=".08"/>
+  <path d="M80 560H1120" stroke="white" stroke-opacity=".08"/>
+  <circle cx="320" cy="310" r="85" stroke="#F04DB8" stroke-opacity=".5"/>
+  <circle cx="780" cy="385" r="140" stroke="#C8F04D" stroke-opacity=".25"/>
+  <text x="90" y="112" fill="#F0EEE8" font-family="Arial" font-size="56" font-weight="700">FAST</text>
+</svg>
